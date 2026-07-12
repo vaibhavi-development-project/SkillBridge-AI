@@ -7,9 +7,6 @@
 [![React Version](https://img.shields.io/badge/React-19.0-61DAFB?style=flat-square&logo=react)](https://react.dev)
 [![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=flat-square&logo=mongodb)](https://www.mongodb.com)
 
-[🌐 Live Demo Link](https://your-live-demo-url.com) | [📽️ Video Walkthrough](https://your-video-link.com)
-
----
 
 ## <img src="https://api.iconify.design/lucide:lightbulb.svg?color=%238E75C2" width="22" height="22" align="center" /> Overview
 
